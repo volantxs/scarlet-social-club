@@ -31,10 +31,13 @@ p{margin:0 0 1em}
 .btn.fill{background:var(--cream);color:var(--red);border-color:var(--cream)}
 .btn.solid{background:var(--red);color:var(--cream);border-color:var(--red)}
 
-/* logo lockup: cramped Caslon italic */
-.logo{font-family:var(--serif);font-style:italic;text-decoration:none;line-height:.8;display:inline-block;text-align:right}
-.logo b{display:block;font-weight:400;letter-spacing:-.07em;font-size:30px;padding-right:.06em}
-.logo small{display:block;font:400 10.5px var(--sans);font-style:normal;letter-spacing:-.01em;margin-top:2px}
+/* logo lockup: traced from the Instagram profile picture */
+.logo{display:inline-block;text-decoration:none;line-height:0}
+.mark{display:block;height:auto;overflow:visible}
+.mark text{fill:currentColor}
+.mark .m1{font-family:var(--serif);font-style:italic;font-weight:400;letter-spacing:-27px}
+.mark .m2{font-family:var(--sans);font-style:normal;font-weight:400;letter-spacing:-4.17px}
+nav .mark{width:118px}
 
 /* nav */
 nav{position:sticky;top:0;z-index:20;background:var(--red);color:var(--cream);padding:12px max(5vw,16px);border-bottom:1px solid #ffffff22}
@@ -50,9 +53,8 @@ nav .btn{min-height:44px;padding:0 20px;font-size:15px}
 .hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(32px,5vw,72px);align-items:center}
 .hero .tag{font-weight:700;font-size:15px;display:flex;gap:10px;flex-wrap:wrap;margin-bottom:22px}
 .hero .tag span{border:1.5px solid #fffae388;border-radius:999px;padding:5px 14px}
-.big{font-family:var(--serif);font-style:italic;line-height:.78;margin:0 0 28px}
-.big b{display:block;font-weight:400;font-size:clamp(84px,15vw,200px);letter-spacing:-.075em;margin-left:-.04em}
-.big small{display:block;font:400 clamp(22px,3vw,36px) var(--sans);letter-spacing:-.02em;margin-top:14px;padding-left:.2em}
+.big{margin:0 0 30px;line-height:0}
+.big .mark{width:clamp(260px,44vw,560px);margin-left:-.6%}
 .hero p.lead{font-size:clamp(19px,1.8vw,23px);max-width:30ch;margin-bottom:30px}
 .ctas{display:flex;gap:12px;flex-wrap:wrap}
 .stack{position:relative;aspect-ratio:1/1.05}
@@ -168,8 +170,7 @@ nav .btn{min-height:44px;padding:0 20px;font-size:15px}
 @media(max-width:520px){.offer{grid-template-columns:minmax(0,1fr)}.offer div:nth-child(even){padding-left:0;border-left:0}}
 
 footer .wrap{display:flex;justify-content:space-between;gap:32px;flex-wrap:wrap;align-items:end}
-footer .logo b{font-size:clamp(64px,10vw,130px)}
-footer .logo small{font-size:clamp(16px,2vw,24px);margin-top:8px}
+footer .mark{width:clamp(220px,34vw,420px)}
 footer ul{list-style:none;margin:0;padding:0;display:grid;gap:8px;font-weight:700}
 footer .fine{width:100%;font-size:14px;opacity:.7;border-top:1px solid #fffae333;padding-top:20px;margin-top:20px}
 </style>
@@ -178,7 +179,7 @@ footer .fine{width:100%;font-size:14px;opacity:.7;border-top:1px solid #fffae333
 
 <nav>
   <div class="wrap">
-    <a class="logo" href="#top" aria-label="Scarlet Social Club home"><b>scarlet</b><small>social club</small></a>
+    <a class="logo" href="#top" aria-label="Scarlet Social Club home"><svg class="mark" viewBox="198 322 680 322" role="img" aria-label="scarlet social club"><text x="206.75" y="554" font-size="262" letter-spacing="-27" class="m1">scarlet</text><text x="375.6" y="637" font-size="108.85" letter-spacing="-4.17" class="m2">social club</text></svg></a>
     <ul>
       <li><a href="#next">Next event</a></li>
       <li><a href="#do">What we do</a></li>
@@ -194,7 +195,7 @@ footer .fine{width:100%;font-size:14px;opacity:.7;border-top:1px solid #fffae333
   <div class="wrap">
     <div>
       <div class="tag"><span>Women only</span><span>Bangalore</span></div>
-      <h1 class="big" aria-label="scarlet social club"><b>scarlet</b><small>social club</small></h1>
+      <h1 class="big"><svg class="mark" viewBox="198 322 680 322" role="img" aria-label="scarlet social club"><text x="206.75" y="554" font-size="262" letter-spacing="-27" class="m1">scarlet</text><text x="375.6" y="637" font-size="108.85" letter-spacing="-4.17" class="m2">social club</text></svg></h1>
       <p class="lead">The girls' club you wish you found sooner. Curated mornings, afternoons and evenings for women who move differently.</p>
       <div class="ctas">
         <a class="btn fill" href="#next">See the next event</a>
@@ -339,7 +340,7 @@ footer .fine{width:100%;font-size:14px;opacity:.7;border-top:1px solid #fffae333
 
 <footer class="band red">
   <div class="wrap">
-    <a class="logo" href="#top" style="text-align:left"><b>scarlet</b><small>social club</small></a>
+    <a class="logo" href="#top" aria-label="Back to top"><svg class="mark" viewBox="198 322 680 322" role="img" aria-label="scarlet social club"><text x="206.75" y="554" font-size="262" letter-spacing="-27" class="m1">scarlet</text><text x="375.6" y="637" font-size="108.85" letter-spacing="-4.17" class="m2">social club</text></svg></a>
     <ul>
       <li><a href="https://www.instagram.com/scarlet.socialclub/">Instagram</a></li>
       <li><a href="https://offlyn.life/host-profile/68511ae493a53a2cc10a6be3">Events on Offlyn</a></li>
