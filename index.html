@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Scarlet Social Club</title>
+<meta name="claude:search" content="Website for a women-only social club in Bangalore, with the next event, photos, testimonials, partner brands and a form to join the WhatsApp community with an Instagram handle and phone number. Deep scarlet and cream, italic Caslon headings and Lato body, like an editorial lifestyle club site.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&family=Lato:wght@400;700;900&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--red:#B6001C;--deep:#8a0015;--cream:#FFFAE3;--ink:#2a0008;--serif:"Libre Caslon Text","Big Caslon","Adobe Caslon Pro",Georgia,serif;--sans:Lato,system-ui,sans-serif}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--cream);color:var(--ink);font:17px/1.6 var(--sans);overflow-x:clip}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3{font-family:var(--serif);font-style:italic;font-weight:400;line-height:1.02;letter-spacing:-.035em;margin:0}
+h2{font-size:clamp(40px,6vw,76px)}
+h3{font-size:clamp(26px,2.6vw,34px)}
+p{margin:0 0 1em}
+.band{padding-block:clamp(56px,8vw,112px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.red{background:var(--red);color:var(--cream)}
+.deep{background:var(--deep);color:var(--cream)}
+.kick{font-weight:700;font-size:15px;margin-bottom:14px;opacity:.85}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:0 26px;border-radius:999px;font:700 16px var(--sans);text-decoration:none;border:2px solid currentColor;transition:transform .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn:focus-visible,a:focus-visible{outline:3px solid var(--cream);outline-offset:3px}
+.cream a:focus-visible,.cream .btn:focus-visible{outline-color:var(--red)}
+.btn.fill{background:var(--cream);color:var(--red);border-color:var(--cream)}
+.btn.solid{background:var(--red);color:var(--cream);border-color:var(--red)}
+
+/* logo lockup: cramped Caslon italic */
+.logo{font-family:var(--serif);font-style:italic;text-decoration:none;line-height:.8;display:inline-block;text-align:right}
+.logo b{display:block;font-weight:400;letter-spacing:-.07em;font-size:30px;padding-right:.06em}
+.logo small{display:block;font:400 10.5px var(--sans);font-style:normal;letter-spacing:-.01em;margin-top:2px}
+
+/* nav */
+nav{position:sticky;top:0;z-index:20;background:var(--red);color:var(--cream);padding:12px max(5vw,16px);border-bottom:1px solid #ffffff22}
+nav .wrap{display:flex;align-items:center;gap:24px}
+nav ul{display:flex;gap:22px;list-style:none;margin:0 0 0 auto;padding:0;font-weight:700;font-size:15px}
+nav ul a{text-decoration:none;opacity:.9}
+nav ul a:hover{opacity:1;text-decoration:underline;text-underline-offset:5px}
+nav .btn{min-height:44px;padding:0 20px;font-size:15px}
+@media(max-width:860px){nav ul{display:none}nav .btn{margin-left:auto}}
+
+/* hero */
+.hero{padding-top:clamp(40px,6vw,80px);padding-bottom:clamp(56px,7vw,96px)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(32px,5vw,72px);align-items:center}
+.hero .tag{font-weight:700;font-size:15px;display:flex;gap:10px;flex-wrap:wrap;margin-bottom:22px}
+.hero .tag span{border:1.5px solid #fffae388;border-radius:999px;padding:5px 14px}
+.big{font-family:var(--serif);font-style:italic;line-height:.78;margin:0 0 28px}
+.big b{display:block;font-weight:400;font-size:clamp(84px,15vw,200px);letter-spacing:-.075em;margin-left:-.04em}
+.big small{display:block;font:400 clamp(22px,3vw,36px) var(--sans);letter-spacing:-.02em;margin-top:14px;padding-left:.2em}
+.hero p.lead{font-size:clamp(19px,1.8vw,23px);max-width:30ch;margin-bottom:30px}
+.ctas{display:flex;gap:12px;flex-wrap:wrap}
+.stack{position:relative;aspect-ratio:1/1.05}
+.stack figure{position:absolute;margin:0;background:var(--cream);padding:10px 10px 38px;box-shadow:0 24px 50px #3a000c55;border-radius:3px}
+.stack figure img{width:100%;height:100%;object-fit:cover}
+.stack figcaption{position:absolute;bottom:8px;left:12px;color:var(--ink);font:italic 17px var(--serif);letter-spacing:-.02em}
+.stack .a{width:62%;height:62%;left:0;top:4%;transform:rotate(-5deg)}
+.stack .b{width:58%;height:56%;right:0;top:0;transform:rotate(4deg)}
+.stack .c{width:64%;height:54%;left:20%;bottom:0;transform:rotate(-1.5deg)}
+@media(max-width:820px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.stack{max-width:520px;width:100%;margin:0 auto}}
+
+/* ribbon */
+.ribbon{background:var(--cream);color:var(--red);overflow:hidden;border-block:2px solid var(--red);padding:14px 0}
+.ribbon div{display:flex;gap:40px;width:max-content;animation:roll 32s linear infinite;font:italic clamp(26px,3vw,38px) var(--serif);letter-spacing:-.04em;white-space:nowrap}
+.ribbon i{font-style:normal;opacity:.5}
+@keyframes roll{to{transform:translateX(-50%)}}
+@media(prefers-reduced-motion:reduce){.ribbon div{animation:none}html{scroll-behavior:auto}.btn{transition:none}}
+
+/* next event */
+.event .wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(32px,5vw,72px);align-items:center}
+.event .poster{border-radius:6px;overflow:hidden;box-shadow:0 30px 60px #2a000833}
+.event h2{color:var(--red);margin-bottom:10px}
+.when{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-block:1.5px solid var(--red);margin:26px 0}
+.when div{padding:14px 12px 14px 0}
+.when div+div{border-left:1.5px solid var(--red);padding-left:14px}
+.when small{display:block;font-size:14px;font-weight:700;color:var(--red)}
+.when strong{font:italic clamp(20px,2.2vw,28px) var(--serif);letter-spacing:-.03em;font-weight:400}
+.event ul{margin:0 0 28px;padding:0;list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:8px 24px}
+.event li{padding-left:22px;position:relative}
+.event li::before{content:"";position:absolute;left:0;top:.55em;width:10px;height:10px;border-radius:50%;background:var(--red)}
+.price{display:flex;align-items:center;gap:20px;flex-wrap:wrap}
+.price strong{font:italic 44px var(--serif);color:var(--red);letter-spacing:-.04em;font-weight:400}
+#soon{font-weight:700;color:var(--red)}
+@media(max-width:820px){.event .wrap{grid-template-columns:minmax(0,1fr)}.event .poster{max-width:460px}}
+
+/* because */
+.because .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:clamp(32px,5vw,80px);align-items:start}
+.because ol{list-style:none;margin:0;padding:0}
+.because li{font:italic clamp(24px,2.8vw,36px)/1.15 var(--serif);letter-spacing:-.03em;padding:22px 0;border-top:1.5px solid #fffae355}
+.because li:last-child{border-bottom:1.5px solid #fffae355}
+@media(max-width:820px){.because .wrap{grid-template-columns:minmax(0,1fr)}}
+
+/* what we do */
+.head{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:40px}
+.head p{max-width:42ch;margin:0}
+.cream h2{color:var(--red)}
+.cards{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px}
+.card{position:relative;border-radius:6px;overflow:hidden;aspect-ratio:3/4.4;color:var(--cream);background:var(--red)}
+.card img{width:100%;height:100%;object-fit:cover}
+.card div{position:absolute;inset:auto 0 0 0;padding:60px 18px 18px;background:linear-gradient(transparent,#5a000ee6)}
+.card h3{margin-bottom:6px}
+.card p{font-size:15px;line-height:1.4;margin:0}
+@media(max-width:1000px){.cards{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:620px){.cards{grid-template-columns:repeat(2,minmax(0,1fr))}.card p{display:none}}
+
+/* numbers */
+.nums{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0}
+.nums div{padding:10px 24px 10px 0}
+.nums div+div{border-left:1.5px solid #fffae355;padding-left:24px}
+.nums strong{display:block;font:italic clamp(56px,7vw,104px)/1 var(--serif);letter-spacing:-.06em;font-weight:400}
+.nums span{font-size:16px;display:block;max-width:22ch;margin-top:8px}
+@media(max-width:820px){.nums{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:32px}.nums div:nth-child(3){border-left:0;padding-left:0}}
+
+/* scrollers */
+.rail{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:12px;scrollbar-width:thin}
+.rail>*{scroll-snap-align:start;flex:none}
+.arrows{display:flex;gap:10px}
+.arrows button{width:48px;height:48px;border-radius:50%;border:2px solid currentColor;background:none;color:inherit;font:700 20px var(--sans);cursor:pointer}
+.arrows button:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+.quote{width:min(380px,82vw);background:var(--cream);color:var(--ink);border-radius:6px;padding:28px;display:flex;flex-direction:column}
+.quote p{font:italic 21px/1.35 var(--serif);letter-spacing:-.02em;flex:1}
+.quote b{display:block}
+.quote small{color:var(--red);font-weight:700;font-size:14px}
+.shot{width:min(300px,70vw);aspect-ratio:4/5;border-radius:6px;overflow:hidden}
+.shot img{width:100%;height:100%;object-fit:cover}
+
+/* partners */
+.partners{display:flex;flex-wrap:wrap;gap:12px 14px;margin:0;padding:0;list-style:none}
+.partners li{font:italic clamp(22px,2.4vw,32px) var(--serif);letter-spacing:-.04em;color:var(--red);border:1.5px solid var(--red);border-radius:999px;padding:6px 22px 9px}
+.partners li.hi{background:var(--red);color:var(--cream)}
+
+/* join */
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin:40px 0}
+.steps div{border:1.5px solid #fffae366;border-radius:6px;padding:28px}
+.steps em{font:italic 64px/1 var(--serif);letter-spacing:-.05em;display:block;margin-bottom:12px;opacity:.6}
+.steps h3{margin-bottom:8px}
+.steps p{margin:0;font-size:16px}
+@media(max-width:820px){.steps{grid-template-columns:minmax(0,1fr)}}
+
+/* join form */
+.join{background:var(--cream);color:var(--ink);border-radius:8px;padding:clamp(22px,3vw,36px);display:grid;gap:16px;margin-top:8px}
+.join h3{color:var(--red)}
+.join .row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.join label{display:grid;gap:6px;font-weight:700;font-size:15px}
+.join input,.join select{font:16px var(--sans);min-height:50px;padding:0 14px;border:1.5px solid var(--red);border-radius:6px;background:#fff;color:var(--ink);width:100%}
+.join input:focus-visible,.join select:focus-visible,.join .btn:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+.join .check{display:flex;gap:12px;align-items:flex-start;font-weight:400}
+.join .check input{width:22px;min-height:22px;height:22px;flex:none;accent-color:var(--red);margin-top:2px}
+.join .btn.fill{background:var(--red);color:var(--cream);border-color:var(--red);cursor:pointer}
+.join .btn:not(.fill){color:var(--red)}
+.join .msg{margin:0;font-weight:700;color:var(--red);min-height:1.4em}
+.join [aria-invalid=true]{border-width:2.5px;background:#fff0f2}
+@media(max-width:760px){.join .row{grid-template-columns:minmax(0,1fr)}}
+
+/* brands */
+.brands .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:clamp(32px,5vw,80px)}
+.offer{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0;border-top:1.5px solid var(--red)}
+.offer div{padding:22px 20px 22px 0;border-bottom:1.5px solid var(--red)}
+.offer div:nth-child(even){padding-left:20px;border-left:1.5px solid var(--red)}
+.offer h3{color:var(--red);margin-bottom:6px;font-size:26px}
+.offer p{margin:0;font-size:16px}
+@media(max-width:820px){.brands .wrap{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:520px){.offer{grid-template-columns:minmax(0,1fr)}.offer div:nth-child(even){padding-left:0;border-left:0}}
+
+footer .wrap{display:flex;justify-content:space-between;gap:32px;flex-wrap:wrap;align-items:end}
+footer .logo b{font-size:clamp(64px,10vw,130px)}
+footer .logo small{font-size:clamp(16px,2vw,24px);margin-top:8px}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:8px;font-weight:700}
+footer .fine{width:100%;font-size:14px;opacity:.7;border-top:1px solid #fffae333;padding-top:20px;margin-top:20px}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="Scarlet Social Club home"><b>scarlet</b><small>social club</small></a>
+    <ul>
+      <li><a href="#next">Next event</a></li>
+      <li><a href="#do">What we do</a></li>
+      <li><a href="#love">Love notes</a></li>
+      <li><a href="#join">Join</a></li>
+      <li><a href="#brands">Partner with us</a></li>
+    </ul>
+    <a class="btn fill" href="https://offlyn.life/e/qIQVa7V">Get tickets</a>
+  </div>
+</nav>
+
+<header class="band red hero" id="top">
+  <div class="wrap">
+    <div>
+      <div class="tag"><span>Women only</span><span>Bangalore</span></div>
+      <h1 class="big" aria-label="scarlet social club"><b>scarlet</b><small>social club</small></h1>
+      <p class="lead">The girls' club you wish you found sooner. Curated mornings, afternoons and evenings for women who move differently.</p>
+      <div class="ctas">
+        <a class="btn fill" href="#next">See the next event</a>
+        <a class="btn" href="#join">Join the community</a>
+      </div>
+    </div>
+    <div class="stack" aria-hidden="true">
+      <figure class="a"><img src="img/DbiXCRRHxT8.jpg" alt=""><figcaption>the girls, plural</figcaption></figure>
+      <figure class="b"><img src="img/DWVMGRPE-T1.jpg" alt=""><figcaption>side quests</figcaption></figure>
+      <figure class="c"><img src="img/Dg4PQ3CEn7Q.jpg" alt=""><figcaption>most fun in 30 days</figcaption></figure>
+    </div>
+  </div>
+</header>
+
+<div class="ribbon" aria-hidden="true"><div id="roll"></div></div>
+
+<section class="band cream event" id="next">
+  <div class="wrap">
+    <a class="poster" href="https://offlyn.life/e/qIQVa7V"><img src="img/xmas.jpg" alt="Frosted: Christmas cookie decorating, Sunday 20 December at Kaykoy, girls only"></a>
+    <div>
+      <div class="kick">Next up · <span id="soon">Sunday</span></div>
+      <h2>Frosted: Christmas cookie decoration</h2>
+      <p>What is Christmas without Christmas cookies? We're decorating our own, yes, even if your artistic abilities peaked at drawing a smiley face.</p>
+      <div class="when">
+        <div><small>Date</small><strong>Sun, 20 Dec</strong></div>
+        <div><small>Time</small><strong>4 pm onwards</strong></div>
+        <div><small>Where</small><strong>Kaykoy, Sarjapura</strong></div>
+      </div>
+      <ul id="incl"></ul>
+      <div class="price"><strong>₹850</strong><a class="btn solid" href="https://offlyn.life/e/qIQVa7V">Book on Offlyn</a></div>
+    </div>
+  </div>
+</section>
+
+<section class="band red because">
+  <div class="wrap">
+    <div>
+      <div class="kick">Be lively. Be spontaneous. Be Scarlet.</div>
+      <h2>Because…</h2>
+    </div>
+    <ol>
+      <li>being iconic is a team sport.</li>
+      <li>main-character energy should never be wasted on mid rooms.</li>
+      <li>sitting at home doom-scrolling is not a lifestyle.</li>
+      <li>you don't have to wait for your friends to be free. Come alone, leave with a gang.</li>
+    </ol>
+  </div>
+</section>
+
+<section class="band cream" id="do">
+  <div class="wrap">
+    <div class="head">
+      <h2>Say yes to everything</h2>
+      <p>Every week there's something new. Pick a side quest, drag a friend along, or come solo and meet the girls there.</p>
+    </div>
+    <div class="cards" id="cards"></div>
+  </div>
+</section>
+
+<section class="band deep">
+  <div class="wrap">
+    <div class="kick">Proof of Scarlet</div>
+    <div class="nums">
+      <div><strong>18.4K</strong><span>girls following along on Instagram</span></div>
+      <div><strong>4.7</strong><span>average rating from 44 reviews on Offlyn</span></div>
+      <div><strong>20+</strong><span>brands and venues we've hosted with</span></div>
+      <div><strong>Monthly</strong><span>Reading Room book club with Penguin India</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="band red" id="love">
+  <div class="wrap">
+    <div class="head">
+      <h2>We love you too!</h2>
+      <div class="arrows"><button type="button" data-r="q" data-d="-1" aria-label="Previous">←</button><button type="button" data-r="q" data-d="1" aria-label="Next">→</button></div>
+    </div>
+    <div class="rail" id="q" tabindex="0" aria-label="Notes from the girls"></div>
+  </div>
+</section>
+
+<section class="band cream">
+  <div class="wrap">
+    <div class="head">
+      <h2>Hall of slay</h2>
+      <div class="arrows" style="color:var(--red)"><button type="button" data-r="g" data-d="-1" aria-label="Previous">←</button><button type="button" data-r="g" data-d="1" aria-label="Next">→</button></div>
+    </div>
+    <div class="rail" id="g" tabindex="0" aria-label="Photos from past events"></div>
+    <p style="margin-top:28px"><a class="btn solid" href="https://www.instagram.com/scarlet.socialclub/">More on @scarlet.socialclub</a></p>
+  </div>
+</section>
+
+<section class="band cream" style="padding-top:0">
+  <div class="wrap">
+    <div class="head"><h2>Who we've hosted with</h2><p>Studios, breweries, cafés and brands across Bangalore.</p></div>
+    <ul class="partners" id="partners"></ul>
+  </div>
+</section>
+
+<section class="band red" id="join">
+  <div class="wrap">
+    <div class="kick">No fees, no forms, no awkward intros</div>
+    <h2>How to join Scarlet</h2>
+    <div class="steps">
+      <div><em>i.</em><h3>Follow along</h3><p>Every event drops on Instagram first. Turn on notifications, they sell out.</p></div>
+      <div><em>ii.</em><h3>Come to an event</h3><p>Book a spot on Offlyn. Come alone, that's literally the point.</p></div>
+      <div><em>iii.</em><h3>Get the group</h3><p>Leave your Instagram and number below and we'll add you to the Scarlet WhatsApp community.</p></div>
+    </div>
+    <form class="join" id="joinForm" novalidate>
+      <h3>Add me to the WhatsApp community</h3>
+      <div class="row">
+        <label>Your name<input id="fName" name="name" autocomplete="name" required placeholder="Ananya"></label>
+        <label>Instagram handle<input id="fIg" name="instagram" autocomplete="off" required placeholder="@yourhandle"></label>
+        <label>WhatsApp number<input id="fPhone" name="phone" type="tel" inputmode="tel" autocomplete="tel" required placeholder="+91 98765 43210"></label>
+      </div>
+      <label>Been to a Scarlet event yet?
+        <select id="fEvent" name="event"><option value="">Not yet, first time</option><option>Yes, I've been to one</option><option>Coming to Frosted on 20 Dec</option></select>
+      </label>
+      <label class="check"><input id="fOk" type="checkbox" required> I'm a woman in Bangalore and I'm happy for Scarlet to add me to the WhatsApp community.</label>
+      <div class="ctas"><button class="btn fill" type="submit" id="fBtn">Count me in</button><a class="btn" href="https://www.instagram.com/scarlet.socialclub/">Follow @scarlet.socialclub</a></div>
+      <p class="msg" id="fMsg" role="status" aria-live="polite"></p>
+    </form>
+  </div>
+</section>
+
+<section class="band cream brands" id="brands">
+  <div class="wrap">
+    <div>
+      <div class="kick" style="color:var(--red)">For brands and venues</div>
+      <h2>Bring your brand to the girls</h2>
+      <p style="margin-top:20px;max-width:40ch">An engaged community of women in Bangalore who show up, try things and post about it. We design the experience, fill the room and make the content.</p>
+      <div class="ctas"><a class="btn solid" href="https://ig.me/m/scarlet.socialclub">Message us on Instagram</a></div>
+    </div>
+    <div class="offer">
+      <div><h3>Hosted experiences</h3><p>A Scarlet event built around your space or product, like our kickboxing days with Honour MMA.</p></div>
+      <div><h3>Book club sponsorship</h3><p>Put your title or product in the Reading Room, which runs monthly with Penguin India.</p></div>
+      <div><h3>Sampling and launches</h3><p>Get your product into the hands of a room full of women who'll actually use it.</p></div>
+      <div><h3>Content and giveaways</h3><p>Reels, carousels and giveaways on a page of 18.4K followers who comment and share.</p></div>
+    </div>
+  </div>
+</section>
+
+<footer class="band red">
+  <div class="wrap">
+    <a class="logo" href="#top" style="text-align:left"><b>scarlet</b><small>social club</small></a>
+    <ul>
+      <li><a href="https://www.instagram.com/scarlet.socialclub/">Instagram</a></li>
+      <li><a href="https://offlyn.life/host-profile/68511ae493a53a2cc10a6be3">Events on Offlyn</a></li>
+      <li><a href="#brands">Partner with us</a></li>
+    </ul>
+    <div class="fine">Women only · Bangalore · Viva la Scarlet</div>
+  </div>
+</footer>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+
+const words=['be lively','be spontaneous','be energetic','be howdy?','be scarlet'];
+const line=words.map(w=>`<span>${w}</span><i>✶</i>`).join('');
+$('roll').innerHTML=line+line+line+line;
+
+$('incl').innerHTML=['A set of 4 cookies to decorate and take home','Piping bags, icing colours and sprinkles','A guided session with a professional chef','Christmas games, challenges and competitions','A Christmas Polaroid to keep'].map(t=>`<li>${esc(t)}</li>`).join('');
+
+{
+  const ev=new Date(2026,11,20),now=new Date();now.setHours(0,0,0,0);
+  const d=Math.round((ev-now)/864e5);
+  $('soon').textContent=d>1?`in ${d} days`:d===1?'tomorrow':d===0?'today':'Sunday 20 December';
+}
+
+$('cards').innerHTML=[
+  ['Move','Kickboxing, muay thai, pilates, pickleball and run days.','DeRx0e-H24V'],
+  ['Make','Clay charms, pottery, pizza, sushi and sip and paint.','DXIv3IARSDA'],
+  ['Read','The Reading Room, our monthly book club with Penguin India.','DcdNN89n26o'],
+  ['Mix','Socials, Diwali mixers, movie nights and vision boards.','DewYH_inxlN'],
+  ['Go','Day trips and girls\' getaways, like Channapatna and horseback riding.','DbmkmDtRpbN']
+].map(([t,p,i])=>`<article class="card"><img src="img/${i}.jpg" alt="" loading="lazy"><div><h3>${t}</h3><p>${p}</p></div></article>`).join('');
+
+$('q').innerHTML=[
+  ['I had just moved to Bangalore and this made me feel like I finally belong somewhere. Among baddies <3','Gursimran','WoW Wild Within'],
+  ['Joined one trip and suddenly I wasn\'t doing things alone anymore!!!! Girls gang is so cool!','Amisha','Channapatna trip'],
+  ['I came to decorate candles and make pizzas but somehow left emotionally lighter, with a cute candle, new friends, and a suspiciously good mood. :)','Mehal','Pizza party'],
+  ['got clay all over myself hahaha made something ugly but cute ;) thanks scarlet for making me feel oddly proud and relaxed.','Akshata','Pottery workshop'],
+  ['I came to play pickleball, accidentally got competitive, made friends between games, and now I\'m sore but smiling like an idiot.','Kay','Pickleball'],
+  ['I was excited from the start, felt weirdly powerful on the horse, met great people, and forgot all my stress for once!!! LESSGOURRRR','Sarika','Horseback riding'],
+  ['Came iconic. Left with new fans.','Krupali Vaghela','Arcade date']
+].map(([t,n,e])=>`<figure class="quote" style="margin:0"><p>“${esc(t)}”</p><figcaption><b>${esc(n)}</b><small>${esc(e)}</small></figcaption></figure>`).join('');
+
+$('g').innerHTML=['DWAuW9okWms','DaKTfbcHwEc','DYwAyABRncx','DWlJoQjkTE2','DYcByZmn0bs','Dc8AMX5H0qH','DbSwXMSn2d-','DV01PHskYnn','DdTCp0cRQPl','DZZra1tRz8_','DcTt6p3nxTF','DgrNQBGn3EX','Dg90H8fRSvp','DYPJZ0FRFnv']
+  .map(i=>`<div class="shot"><img src="img/${i}.jpg" alt="Scarlet Social Club event photo" loading="lazy"></div>`).join('');
+
+const hi=['Penguin India','Nike After Dark Tour','Honour MMA','Café Coffee Day','Grover Zampa'];
+$('partners').innerHTML=[...hi,'Foo','Brik Oven','Mai Mai','Mannheim Craft Brewery','Manah Pilates Café','Biergarten','Molly\'s Courtyard','Kaykoy','Faith by Akshata','Local Ferment Co.','Kings Equestrian Foundation','The Bangalore Local','Long Story','Briyo','RXN Sports','Offlyn']
+  .map(n=>`<li${hi.includes(n)?' class="hi"':''}>${esc(n)}</li>`).join('');
+
+document.querySelectorAll('.arrows button').forEach(b=>b.addEventListener('click',()=>{
+  const r=$(b.dataset.r);r.scrollBy({left:+b.dataset.d*r.clientWidth*.8,behavior:'smooth'});
+}));
+// Join form → Google Sheet. Paste the Apps Script web app URL here (see google-sheet-script.gs).
+const SHEET_URL='';
+{
+  const f=$('joinForm'),msg=$('fMsg'),btn=$('fBtn');
+  const say=t=>msg.textContent=t;
+  f.addEventListener('submit',async e=>{
+    e.preventDefault();
+    const name=$('fName').value.trim();
+    let ig=$('fIg').value.trim().replace(/^https?:\/\/(www\.)?instagram\.com\//i,'').replace(/[/?].*$/,'').replace(/^@/,'');
+    const phone=$('fPhone').value.replace(/[^\d+]/g,'');
+    const bad=[[$('fName'),!name],[$('fIg'),!/^[A-Za-z0-9._]{1,30}$/.test(ig)],[$('fPhone'),phone.replace(/\D/g,'').length<10],[$('fOk'),!$('fOk').checked]];
+    bad.forEach(([el,b])=>el.setAttribute('aria-invalid',b));
+    const first=bad.find(([,b])=>b);
+    if(first){first[0].focus();say(first[0]===$('fOk')?'Tick the box so we know it\'s okay to add you.':'Check the highlighted field.');return}
+    const row={name,instagram:'@'+ig,phone,event:$('fEvent').value||'Not yet',submitted:new Date().toString()};
+    if(!SHEET_URL){say('Almost there! Sign-ups are being switched on. For now, DM us on Instagram and we\'ll add you.');return}
+    btn.disabled=true;say('Sending…');
+    try{
+      await fetch(SHEET_URL,{method:'POST',mode:'no-cors',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify(row)});
+      f.reset();bad.forEach(([el])=>el.removeAttribute('aria-invalid'));
+      say('You\'re in! We\'ll add you to the WhatsApp community soon. Welcome to the club ♥');
+    }catch(err){say('That didn\'t go through. Try again, or DM us on Instagram.')}
+    btn.disabled=false;
+  });
+}
+document.querySelectorAll('.rail').forEach(r=>r.addEventListener('keydown',e=>{
+  if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();r.scrollBy({left:(e.key==='ArrowRight'?1:-1)*r.clientWidth*.8,behavior:'smooth'})}
+}));
+}
+</script>
+</body>
+</html>
