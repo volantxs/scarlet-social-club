@@ -13,4 +13,4 @@ Static one-page site for [@scarlet.socialclub](https://www.instagram.com/scarlet
 Edit the "Next event" section in `index.html` (title, date, time, place, price, Offlyn link) and replace `img/xmas.jpg`. The countdown date is `new Date(2026,11,20)` in the script (months count from 0).
 
 ## Hosting
-Works on GitHub Pages, Netlify or Vercel as is. No build step.
+Hosted on Vercel, connected to this repo: every push to main redeploys. Also works on GitHub Pages or Netlify. No build step.
